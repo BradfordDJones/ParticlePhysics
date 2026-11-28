@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "ParticlePhysics (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "ParticlePhysics (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
