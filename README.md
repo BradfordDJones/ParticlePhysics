@@ -2,8 +2,4 @@
 
 
 
-TESTING of COPILOT
-
-
-
 
